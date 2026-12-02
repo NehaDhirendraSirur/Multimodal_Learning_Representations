@@ -1,0 +1,9 @@
+*.h5
+*.keras
+*.npy
+*.syn1neg.npy
+*.h5
+*.keras
+*.npy
+*.syn1neg.npy
+*.data-*

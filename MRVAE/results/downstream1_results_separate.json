@@ -1,0 +1,10 @@
+{
+    "Joint Representation": {
+        "MSE": 1.5193357511350387,
+        "MAE": 0.5028999948694852
+    },
+    "Full Combined Representation": {
+        "MSE": 1.4498172857614842,
+        "MAE": 0.5159816653821444
+    }
+}
